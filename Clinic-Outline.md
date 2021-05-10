@@ -4,7 +4,7 @@
 
 ## Examples from the field at different stages or degrees of compliance with the domain specific ideal
 
-- landlab ?
+- landlab (MP: I can evaluate LL on each of F.A.I.R. Intrinsically interesting for me.)
 - python model from comses?
 
 ## using git to achieve those goals
