@@ -4,13 +4,34 @@
 
 ## Examples from the field at different stages or degrees of compliance with the domain specific ideal
 
-- landlab (MP: I can evaluate LL on each of F.A.I.R. Intrinsically interesting for me.)
+- landlab
 - python model from comses?
 
 ## using git to achieve those goals
 
 - zenodo
 - transparency and provenance built in
+
+## hands on git
+
+### intro
+
+- init (if needed)
+- fork
+- clone
+- status
+- branch
+- (edit document)
+- add
+- commit
+- push
+- pull request
+
+### advanced
+
+- resolve merge conflicts with merge commits
+- resolve merge conflicts without merge commits (git stash, rebase, work in branches etc)
+- work on improving an example codebase together
 
 ## advanced git conceptual model
 
@@ -19,11 +40,4 @@
 - rebase
 - pull requests
 - stash
-
-## hands on git
-
-- resolve merge conflicts with merge commits
-- resolve merge conflicts without merge commits (git stash, rebase, work in branches etc)
-- work on improving an example codebase together
-
 
