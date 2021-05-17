@@ -31,12 +31,16 @@ Sample repository: https://github.com/comses/git-fair-clinic
 
 ### advanced
 
+
 - resolve merge conflicts with merge commits
 - resolve merge conflicts without merge commits (git stash, rebase, work in branches etc)
 - work on improving an example codebase together
+- use the [github command line tool](https://github.com/cli/cli)
+- [keep your fork synced with the upstream repository](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) (stretch goal?)
 
 ## advanced git conceptual model
 
+- DAG
 - branches
 - merge
 - rebase
