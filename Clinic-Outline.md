@@ -14,6 +14,8 @@
 
 ## hands on git
 
+Sample repository: https://github.com/comses/git-fair-clinic
+
 ### intro
 
 - init (if needed)
