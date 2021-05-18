@@ -38,12 +38,8 @@ Sample repository: https://github.com/comses/git-fair-clinic
 - use the [github command line tool](https://github.com/cli/cli)
 - [keep your fork synced with the upstream repository](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) (stretch goal?)
 
-## advanced git conceptual model
+## emphasize git conceptual model throughout
 
 - DAG
-- branches
-- merge
-- rebase
-- pull requests
-- stash
-
+- branches, merging and pull requests (gitlab calls these "merge requests", probably better nomenclature)
+- maintain a tidy history: rebase and stash
