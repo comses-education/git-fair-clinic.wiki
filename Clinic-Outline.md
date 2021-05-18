@@ -41,5 +41,5 @@ Sample repository: https://github.com/comses/git-fair-clinic
 ## emphasize git conceptual model throughout
 
 - DAG
-- branches, merging and pull requests (gitlab calls these "merge requests", probably better nomenclature)
+- [branches, merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and pull requests (gitlab calls these "merge requests", probably better nomenclature)
 - maintain a tidy history: rebase and stash
